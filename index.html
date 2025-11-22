@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aplikasi Cuaca</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <h1>Pencarian Cuaca</h1>
+        
+        <input type="text" id="city-input" placeholder="Masukkan Nama Kota...">
+        <button id="search-button">Cari</button>
+
+        <div id="weather-result" class="hidden">
+            <h2 id="city-name"></h2>
+            <p id="temperature"></p>
+            <p id="description"></p>
+            <img id="weather-icon" src="" alt="Ikon Cuaca">
+            <p id="humidity"></p>
+        </div>
+
+        <p id="error-message" class="hidden"></p>
+
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
